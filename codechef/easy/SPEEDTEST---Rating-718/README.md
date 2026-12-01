@@ -55,7 +55,7 @@ Alice
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T17:28:58.203Z  
+**Submitted:** 2026-12-01T17:30:39.202Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -69,7 +69,7 @@ int main() {
 	    int a , x , b , y;
 	    cin >> a >> x >> b >> y;
 	    
-	    double c , d;
+	    float c , d;
 	    c = a/x;
 	    d = b/y;
 	    
