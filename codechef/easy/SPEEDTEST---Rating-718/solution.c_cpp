@@ -9,7 +9,7 @@ int main() {
 	    int a , x , b , y;
 	    cin >> a >> x >> b >> y;
 	    
-	    double c , d;
+	    float c , d;
 	    c = a/x;
 	    d = b/y;
 	    
