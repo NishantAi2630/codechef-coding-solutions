@@ -1,0 +1,28 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	int t;
+	cin >> t;
+	while(t--){
+	    int a , x , b , y;
+	    cin >> a >> x >> b >> y;
+	    
+	    double c , d;
+	    c = a/x;
+	    d = b/y;
+	    
+	    if (c > d){
+	        cout << "ALICE\n";
+	    }
+	    else if (d > c){
+	        cout << "BOB\n";
+	        
+	    }
+	    else {
+	        cout << "EQUAL\n";
+	    }
+	}
+
+}
