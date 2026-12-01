@@ -9,14 +9,12 @@ int main() {
 	    int a , x , b , y;
 	    cin >> a >> x >> b >> y;
 	    
-	    float c , d;
-	    c = a/x;
-	    d = b/y;
+	   
 	    
-	    if (c > d){
+	    if (a*y > b*x){
 	        cout << "ALICE\n";
 	    }
-	    else if (d > c){
+	    else if (b*x > a*y){
 	        cout << "BOB\n";
 	        
 	    }
