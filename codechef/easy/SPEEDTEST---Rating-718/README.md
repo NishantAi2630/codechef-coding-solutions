@@ -55,7 +55,7 @@ Alice
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T17:31:51.209Z  
+**Submitted:** 2026-12-01T17:35:55.370Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -69,14 +69,12 @@ int main() {
 	    int a , x , b , y;
 	    cin >> a >> x >> b >> y;
 	    
-	    float c , d;
-	    c = a/x;
-	    d = b/y;
+	   
 	    
-	    if (c > d){
+	    if (a*y > b*x){
 	        cout << "ALICE\n";
 	    }
-	    else if (d > c){
+	    else if (b*x > a*y){
 	        cout << "BOB\n";
 	        
 	    }
