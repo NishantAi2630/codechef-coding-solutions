@@ -58,7 +58,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T14:11:06.570Z  
+**Submitted:** 2026-12-06T14:11:22.103Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -66,30 +66,32 @@ Output
 using namespace std;
 
 int main() {
-    // your code goes here
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
     int t;
     cin >> t;
     while (t--) {
         int x, y, a, b;
         cin >> x >> y >> a >> b;
 
-        if ((x == a || x == b) && (y == a || y == b)) {
-            cout << "0\n";
-        }
-        else {
-            if ((x == a || x == b) && (y != a || y != b)) {
-                cout << "1\n";
-            }
-            else if ((x != a || x != b) && (y == a || y == b)) {
-                cout << "1\n";
-            }
-            else {
-                cout << "2\n";
-            }
+        int gold = 0;
 
+        // Check if Chef can win in race X
+        if (x != a && x != b) {
+            gold++;
         }
+
+        // Check if Chef can win in race Y
+        if (y != a && y != b) {
+            gold++;
+        }
+
+        cout << gold << "\n";
     }
 
+    return 0;
 }
 ```
 
