@@ -1,16 +1,19 @@
 #include <bits/stdc++.h>
-
 using namespace std;
 
 int main() {
-    // your code goes here
-    int t;
-    cin >> t;
-    while (t--) {
-        int nums[3];
-        cin >> nums[0] >> nums[1] >> nums[2];
-        sort(nums, nums + 3);
-        cout << nums[1] << endl;
-    }
+	// your code goes here
+	int t;
+	cin >> t;
+	while(t--){
+	    int n, x, p;
+	    cin >> n >> x >> p;
+	    if(x*3+(n-x)*(-1) >= p){
+	        cout << "PASS\n";
+	    }
+	    else {
+	        cout <<"FAIL\n";
+	    }
+	}
 
 }
