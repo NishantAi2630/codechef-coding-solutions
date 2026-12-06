@@ -90,7 +90,7 @@ So, Chef will attempt in the order $B \rightarrow A$ and thus obtain $1400$ poin
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T06:07:34.534Z  
+**Submitted:** 2026-12-06T06:08:25.820Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
