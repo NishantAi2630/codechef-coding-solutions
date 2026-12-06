@@ -50,7 +50,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T13:47:47.975Z  
+**Submitted:** 2026-12-06T13:48:42.136Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -62,14 +62,11 @@ int main() {
 	cin >> t;
 	while(t--){
 	    int n;
-	    int a = 1;
+	    
 	    cin >> n;
 	    
-	    while(n!=1){
-	        a = a * n;
-	        n--;
-	    }
-	    cout << a << "\n";
+	   
+	    cout << n*(n-1) << "\n";
 	}
 	return 0;
 
