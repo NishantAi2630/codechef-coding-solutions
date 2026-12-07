@@ -13,7 +13,7 @@ int main() {
         extra = r / 30;
 
         if (extra >= 0) {
-            if (y != 1) {
+            if (y != 1 && x != y) {
                 cout << (x + extra + y) / y << endl;
 
             }
