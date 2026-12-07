@@ -71,7 +71,7 @@ This makes for a total of $15 + 4 = 19$ sticks, and at $9$ sticks per plate he w
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T03:41:43.074Z  
+**Submitted:** 2026-12-07T03:43:12.428Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -89,7 +89,7 @@ int main() {
         extra = r / 30;
 
         if (extra >= 0) {
-            if (y != 1) {
+            if (y != 1 && x != y) {
                 cout << (x + extra + y) / y << endl;
 
             }
