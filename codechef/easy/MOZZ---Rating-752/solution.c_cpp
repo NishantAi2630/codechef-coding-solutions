@@ -1,0 +1,28 @@
+#include <bits/stdc++.h>
+
+using namespace std;
+
+int main() {
+    // your code goes here
+    int t;
+    cin >> t;
+    while (t--) {
+        int x, y, r, extra;
+        cin >> x >> y >> r;
+
+        extra = r / 30;
+
+        if (extra >= 0) {
+            if (y != 1) {
+                cout << (x + extra + y) / y << endl;
+
+            }
+            else {
+
+                cout << (x + extra ) / y << endl;
+            }
+        }
+
+    }
+
+}
